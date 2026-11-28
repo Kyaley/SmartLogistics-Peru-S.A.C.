@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<usuarios>
+  <usuario clave="admin123" nombre="Administrador General" rol="ADMINISTRADOR" usuario="admin"/>
+  <usuario clave="oper123" nombre="Operador de Almacén" rol="OPERADOR" usuario="operador"/>
+  <usuario clave="cli123" nombre="Cliente de Prueba" rol="CLIENTE" usuario="cliente"/>
+  <usuario clave="cli123" nombre="Segundo Cliente" rol="CLIENTE" usuario="cliente2"/>
+</usuarios>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<envios>
+  <envio cliente="cliente" codigo="SL-000002" costoTotal="67.53" destinatario="Luis" destino="Lima" estado="EN_TRANSITO" guiaNumero="GR-000002" peso="10.0" servicios="Seguro Contra Todo Riesgo" tarifa="5.0" tipo="ESTANDAR">
+    <guia>GUÍA DE REMISIÓN N° GR-000002
+Remitente    : cliente
+Destinatario : Luis
+Destino      : Lima
+Peso         : 10.0 kg
+Instrucciones: Entrega en horario de oficina
+Firma requerida: No</guia>
+  </envio>
+  <envio cliente="cliente" codigo="SL-000003" costoTotal="67.53" destinatario="Frank" destino="Lima" estado="REGISTRADO" guiaNumero="GR-000003" peso="10.0" servicios="Seguro Contra Todo Riesgo" tarifa="5.0" tipo="ESTANDAR">
+    <guia>GUÍA DE REMISIÓN N° GR-000003
+Remitente    : cliente
+Destinatario : Frank
+Destino      : Lima
+Peso         : 10.0 kg
+Instrucciones: Entrega en horario de oficina
+Firma requerida: No</guia>
+  </envio>
+  <envio cliente="cliente" codigo="SL-000004" costoTotal="80.29" destinatario="Luciana" destino="Lima" estado="EN_ALMACEN" guiaNumero="GR-000004" peso="12.0" servicios="Seguro Contra Todo Riesgo" tarifa="5.0" tipo="ESTANDAR">
+    <guia>GUÍA DE REMISIÓN N° GR-000004
+Remitente    : cliente
+Destinatario : Luciana
+Destino      : Lima
+Peso         : 12.0 kg
+Instrucciones: Entrega en horario de oficina
+Firma requerida: No</guia>
+  </envio>
+  <envio cliente="cliente" codigo="SL-000005" costoTotal="329.14" destinatario="Luciana" destino="Lima" estado="REGISTRADO" guiaNumero="GR-000005" peso="51.0" servicios="Seguro Contra Todo Riesgo" tarifa="5.0" tipo="ESTANDAR">
+    <guia>GUÍA DE REMISIÓN N° GR-000005
+Remitente    : cliente
+Destinatario : Luciana
+Destino      : Lima
+Peso         : 51.0 kg
+Instrucciones: Entrega en horario de oficina
+Firma requerida: No</guia>
+  </envio>
+  <envio cliente="cliente" codigo="SL-000006" costoTotal="329.14" destinatario="Luciana" destino="Lima" estado="REGISTRADO" guiaNumero="GR-000006" peso="51.0" servicios="Seguro Contra Todo Riesgo" tarifa="5.0" tipo="ESTANDAR">
+    <guia>GUÍA DE REMISIÓN N° GR-000006
+Remitente    : cliente
+Destinatario : Luciana
+Destino      : Lima
+Peso         : 51.0 kg
+Instrucciones: Entrega en horario de oficina
+Firma requerida: No</guia>
+  </envio>
+  <envio cliente="cliente" codigo="SL-000007" costoTotal="329.14" destinatario="Lucia" destino="Lima" estado="REGISTRADO" guiaNumero="GR-000007" peso="51.0" servicios="Seguro Contra Todo Riesgo" tarifa="5.0" tipo="ESTANDAR">
+    <guia>GUÍA DE REMISIÓN N° GR-000007
+Remitente    : cliente
+Destinatario : Lucia
+Destino      : Lima
+Peso         : 51.0 kg
+Instrucciones: Entrega en horario de oficina
+Firma requerida: No</guia>
+  </envio>
+  <envio cliente="cliente" codigo="SL-000008" costoTotal="128.49" destinatario="Luis" destino="Cusco" estado="REGISTRADO" guiaNumero="GR-000008" peso="10.0" servicios="Seguro Contra Todo Riesgo, Entrega con Firma Digital" tarifa="9.0" tipo="EXPRESS">
+    <guia>GUÍA DE REMISIÓN N° GR-000008
+Remitente    : cliente
+Destinatario : Luis
+Destino      : Cusco
+Peso         : 10.0 kg
+Prioridad    : URGENTE - 24 horas
+Firma requerida: Sí</guia>
+  </envio>
+  <envio cliente="cliente" codigo="SL-000009" costoTotal="128.49" destinatario="Daniela" destino="Cusco" estado="REGISTRADO" guiaNumero="GR-000009" peso="10.0" servicios="Seguro Contra Todo Riesgo, Entrega con Firma Digital" tarifa="9.0" tipo="EXPRESS">
+    <guia>GUÍA DE REMISIÓN N° GR-000009
+Remitente    : cliente
+Destinatario : Daniela
+Destino      : Cusco
+Peso         : 10.0 kg
+Prioridad    : URGENTE - 24 horas
+Firma requerida: Sí</guia>
+  </envio>
+  <envio cliente="cliente" codigo="SL-000010" costoTotal="702.76" destinatario="Daniela" destino="Cusco" estado="REGISTRADO" guiaNumero="GR-000010" peso="60.0" servicios="Seguro Contra Todo Riesgo, Entrega con Firma Digital" tarifa="9.0" tipo="EXPRESS">
+    <guia>GUÍA DE REMISIÓN N° GR-000010
+Remitente    : cliente
+Destinatario : Daniela
+Destino      : Cusco
+Peso         : 60.0 kg
+Prioridad    : URGENTE - 24 horas
+Firma requerida: Sí</guia>
+  </envio>
+  <envio cliente="cliente" codigo="SL-000011" costoTotal="1162.18" destinatario="Daniela" destino="Cusco" estado="REGISTRADO" guiaNumero="GR-000011" peso="100.0" servicios="Seguro Contra Todo Riesgo, Entrega con Firma Digital" tarifa="9.0" tipo="EXPRESS">
+    <guia>GUÍA DE REMISIÓN N° GR-000011
+Remitente    : cliente
+Destinatario : Daniela
+Destino      : Cusco
+Peso         : 100.0 kg
+Prioridad    : URGENTE - 24 horas
+Firma requerida: Sí</guia>
+  </envio>
+</envios>
